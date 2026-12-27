@@ -39,7 +39,7 @@ VignetteBuilder: knitr
 Depends:
     R (>= 4.3.0)
 Imports:
-    scSimEval (>= 0.99.17),
+    scSimEval,
     shiny,
     bslib,
     bsicons,
