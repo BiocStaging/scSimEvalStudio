@@ -48,3 +48,4 @@
 ^.*google_key\.json$
 ^.*\.key\.json$
 ^pageviews_cache\.rds$
+^app\.R$
